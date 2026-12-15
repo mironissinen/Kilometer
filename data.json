@@ -1,0 +1,329 @@
+{
+  "quotes": [
+    {
+      "id": "QT-1048",
+      "customer": "Apex Studio",
+      "vehicle": "Volvo XC60 Recharge",
+      "vehiclePrice": 49000,
+      "deposit": 6000,
+      "residualValue": 24500,
+      "termMonths": 48,
+      "annualInterestRatePercent": 4.5,
+      "monthlyServiceFee": 35,
+      "marginPercent": 7,
+      "taxRatePercent": 20,
+      "status": "Review",
+      "date": "15 Dec 2026",
+      "breakdown": {
+        "currency": "EUR",
+        "termMonths": 48,
+        "components": {
+          "depreciation": 385.42,
+          "financeCharge": 126.56,
+          "serviceFee": 35,
+          "margin": 38.29,
+          "vat": 117.05
+        },
+        "subtotal": 585.27,
+        "monthlyTotal": 702.32
+      },
+      "monthly": 702.32,
+      "term": "48 months"
+    },
+    {
+      "id": "QT-1047",
+      "customer": "Morrow & Co.",
+      "vehicle": "Polestar 2 Long range",
+      "vehiclePrice": 44000,
+      "deposit": 5000,
+      "residualValue": 22000,
+      "termMonths": 36,
+      "annualInterestRatePercent": 4.4,
+      "monthlyServiceFee": 30,
+      "marginPercent": 7,
+      "taxRatePercent": 20,
+      "status": "Approved",
+      "date": "14 Dec 2026",
+      "breakdown": {
+        "currency": "EUR",
+        "termMonths": 36,
+        "components": {
+          "depreciation": 472.22,
+          "financeCharge": 111.83,
+          "serviceFee": 30,
+          "margin": 42.98,
+          "vat": 131.41
+        },
+        "subtotal": 657.03,
+        "monthlyTotal": 788.44
+      },
+      "monthly": 788.44,
+      "term": "36 months"
+    },
+    {
+      "id": "QT-1046",
+      "customer": "Fieldwork Group",
+      "vehicle": "BMW i4 eDrive40",
+      "vehiclePrice": 52000,
+      "deposit": 7000,
+      "residualValue": 26000,
+      "termMonths": 48,
+      "annualInterestRatePercent": 4.9,
+      "monthlyServiceFee": 38,
+      "marginPercent": 7,
+      "taxRatePercent": 20,
+      "status": "Pending",
+      "date": "13 Dec 2026",
+      "breakdown": {
+        "currency": "EUR",
+        "termMonths": 48,
+        "components": {
+          "depreciation": 395.83,
+          "financeCharge": 144.96,
+          "serviceFee": 38,
+          "margin": 40.52,
+          "vat": 123.86
+        },
+        "subtotal": 619.31,
+        "monthlyTotal": 743.17
+      },
+      "monthly": 743.17,
+      "term": "48 months"
+    },
+    {
+      "id": "QT-1045",
+      "customer": "Lumen Creative",
+      "vehicle": "Tesla Model Y Long Range",
+      "vehiclePrice": 48000,
+      "deposit": 6000,
+      "residualValue": 24000,
+      "termMonths": 36,
+      "annualInterestRatePercent": 4.5,
+      "monthlyServiceFee": 32,
+      "marginPercent": 7,
+      "taxRatePercent": 20,
+      "status": "Draft",
+      "date": "12 Dec 2026",
+      "breakdown": {
+        "currency": "EUR",
+        "termMonths": 36,
+        "components": {
+          "depreciation": 500,
+          "financeCharge": 123.75,
+          "serviceFee": 32,
+          "margin": 45.9,
+          "vat": 140.33
+        },
+        "subtotal": 701.65,
+        "monthlyTotal": 841.98
+      },
+      "monthly": 841.98,
+      "term": "36 months"
+    },
+    {
+      "id": "QT-1044",
+      "customer": "North & Oak",
+      "vehicle": "Audi Q4 e-tron",
+      "vehiclePrice": 43000,
+      "deposit": 5000,
+      "residualValue": 21500,
+      "termMonths": 48,
+      "annualInterestRatePercent": 4.6,
+      "monthlyServiceFee": 32,
+      "marginPercent": 7,
+      "taxRatePercent": 20,
+      "status": "Approved",
+      "date": "11 Dec 2026",
+      "breakdown": {
+        "currency": "EUR",
+        "termMonths": 48,
+        "components": {
+          "depreciation": 343.75,
+          "financeCharge": 114.04,
+          "serviceFee": 32,
+          "margin": 34.29,
+          "vat": 104.82
+        },
+        "subtotal": 524.08,
+        "monthlyTotal": 628.9
+      },
+      "monthly": 628.9,
+      "term": "48 months"
+    }
+  ],
+  "customers": [
+    {
+      "id": "CUS-021",
+      "name": "Apex Studio",
+      "contact": "Jamie Park",
+      "email": "jamie@apexstudio.co",
+      "vehicles": 3,
+      "status": "Active"
+    },
+    {
+      "id": "CUS-020",
+      "name": "Morrow & Co.",
+      "contact": "Elliot Reed",
+      "email": "elliot@morrow.co",
+      "vehicles": 2,
+      "status": "Active"
+    },
+    {
+      "id": "CUS-019",
+      "name": "Fieldwork Group",
+      "contact": "Nina Patel",
+      "email": "nina@fieldwork.io",
+      "vehicles": 2,
+      "status": "Active"
+    },
+    {
+      "id": "CUS-018",
+      "name": "Lumen Creative",
+      "contact": "Sam Turner",
+      "email": "sam@lumencreative.com",
+      "vehicles": 1,
+      "status": "Active"
+    },
+    {
+      "id": "CUS-017",
+      "name": "North & Oak",
+      "contact": "Harper Lane",
+      "email": "harper@northand.oak",
+      "vehicles": 2,
+      "status": "Active"
+    }
+  ],
+  "vehicles": [
+    { "id": "VEH-101", "make": "Volvo", "model": "XC60 Recharge", "year": 2025, "registration": "APX-101", "customerId": "CUS-021", "supplierId": "SUP-008", "status": "Leased" },
+    { "id": "VEH-102", "make": "Volvo", "model": "EX30", "year": 2024, "registration": "APX-102", "customerId": "CUS-021", "supplierId": "SUP-008", "status": "Leased" },
+    { "id": "VEH-103", "make": "Tesla", "model": "Model 3", "year": 2025, "registration": "APX-103", "customerId": "CUS-021", "supplierId": "SUP-005", "status": "Available" },
+    { "id": "VEH-104", "make": "Polestar", "model": "2 Long range", "year": 2025, "registration": "MRO-201", "customerId": "CUS-020", "supplierId": "SUP-007", "status": "Leased" },
+    { "id": "VEH-105", "make": "BMW", "model": "i4 eDrive40", "year": 2024, "registration": "MRO-202", "customerId": "CUS-020", "supplierId": "SUP-006", "status": "Leased" },
+    { "id": "VEH-106", "make": "BMW", "model": "i4 eDrive40", "year": 2025, "registration": "FLD-301", "customerId": "CUS-019", "supplierId": "SUP-006", "status": "Leased" },
+    { "id": "VEH-107", "make": "Audi", "model": "Q4 e-tron", "year": 2024, "registration": "FLD-302", "customerId": "CUS-019", "supplierId": "SUP-004", "status": "Maintenance" },
+    { "id": "VEH-108", "make": "Tesla", "model": "Model Y Long Range", "year": 2025, "registration": "LUM-401", "customerId": "CUS-018", "supplierId": "SUP-005", "status": "Leased" },
+    { "id": "VEH-109", "make": "Volvo", "model": "XC60 Recharge", "year": 2025, "registration": "NOA-501", "customerId": "CUS-017", "supplierId": "SUP-008", "status": "Leased" },
+    { "id": "VEH-110", "make": "Audi", "model": "Q4 e-tron", "year": 2024, "registration": "NOA-502", "customerId": "CUS-017", "supplierId": "SUP-004", "status": "Available" }
+  ],
+  "suppliers": [
+    {
+      "id": "SUP-008",
+      "name": "Volvo Car Financial Services",
+      "contact": "Rory Bennett",
+      "email": "rory.b@volvo.example",
+      "vehicles": 34,
+      "status": "Active"
+    },
+    {
+      "id": "SUP-007",
+      "name": "Polestar Fleet",
+      "contact": "Morgan Ellis",
+      "email": "morgan@polestar.example",
+      "vehicles": 21,
+      "status": "Active"
+    },
+    {
+      "id": "SUP-006",
+      "name": "BMW Financial Services",
+      "contact": "Taylor Quinn",
+      "email": "taylor.q@bmw.example",
+      "vehicles": 28,
+      "status": "Active"
+    },
+    {
+      "id": "SUP-005",
+      "name": "Tesla Business",
+      "contact": "Casey Lee",
+      "email": "casey@tesla.example",
+      "vehicles": 19,
+      "status": "Active"
+    },
+    {
+      "id": "SUP-004",
+      "name": "Audi Financial Services",
+      "contact": "Robin Meyer",
+      "email": "robin@audi.example",
+      "vehicles": 14,
+      "status": "Active"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "FOR-001",
+      "name": "Vehicle depreciation",
+      "category": "Vehicle",
+      "expression": "(Vehicle price − deposit − residual value) ÷ term",
+      "description": "Monthly value of the vehicle used during the lease.",
+      "updated": "Updated today"
+    },
+    {
+      "id": "FOR-002",
+      "name": "Finance charge",
+      "category": "Pricing",
+      "expression": "((Vehicle price − deposit) + residual value) × APR ÷ 2400",
+      "description": "Monthly financing cost using the lease money-factor approximation.",
+      "updated": "Updated today"
+    },
+    {
+      "id": "FOR-003",
+      "name": "Service fee",
+      "category": "Fees",
+      "expression": "Fixed monthly service fee",
+      "description": "Maintenance and fleet administration included in the lease.",
+      "updated": "Updated today"
+    },
+    {
+      "id": "FOR-004",
+      "name": "Lease margin",
+      "category": "Pricing",
+      "expression": "(Depreciation + finance + service) × margin rate",
+      "description": "Commercial margin applied before tax.",
+      "updated": "Updated today"
+    },
+    {
+      "id": "FOR-005",
+      "name": "VAT",
+      "category": "Fees",
+      "expression": "Pre-tax monthly total × VAT rate",
+      "description": "Tax applied after depreciation, finance, service and margin.",
+      "updated": "Updated today"
+    },
+    {
+      "id": "FOR-006",
+      "name": "Total monthly lease",
+      "category": "Pricing",
+      "expression": "Depreciation + finance + service + margin + VAT",
+      "description": "Final monthly amount shown on the customer quote.",
+      "updated": "Updated today"
+    }
+  ],
+  "contracts": [
+    {
+      "id": "CON-001",
+      "quoteId": "QT-1047",
+      "vehicleId": "VEH-104",
+      "customerId": "CUS-020",
+      "customer": "Morrow & Co.",
+      "vehicle": "Polestar 2 Long range",
+      "registration": "MRO-201",
+      "termMonths": 36,
+      "monthly": 788.44,
+      "breakdown": {
+        "currency": "EUR",
+        "termMonths": 36,
+        "components": {
+          "depreciation": 472.22,
+          "financeCharge": 111.83,
+          "serviceFee": 30,
+          "margin": 42.98,
+          "vat": 131.41
+        },
+        "subtotal": 657.03,
+        "monthlyTotal": 788.44
+      },
+      "startDate": "2025-01-15",
+      "endDate": "2028-01-15",
+      "status": "Active"
+    }
+  ]
+}

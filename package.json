@@ -1,0 +1,17 @@
+{
+  "name": "kilometer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app-server.cjs",
+  "scripts": {
+    "start": "node app-server.cjs",
+    "mcp": "node mcp-server.mjs",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.5.0",
+    "zod": "^4.6.7"
+  }
+}

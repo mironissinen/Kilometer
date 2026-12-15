@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f7f8" />
+    <title>Grud — Vehicle leasing workspace</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#" aria-label="Grud home">
+          <span class="brand-mark">g</span>
+          <span>grud<span class="brand-dot">.</span></span>
+        </a>
+        <div class="workspace-switcher">
+          <span class="workspace-icon">N</span>
+          <span class="workspace-copy"><strong>Northstar Mobility</strong><small>Leasing workspace</small></span>
+          <span class="chevron">⌄</span>
+        </div>
+        <p class="nav-label">WORKSPACE</p>
+        <nav class="main-nav" aria-label="Main navigation">
+          <button class="nav-item active" data-view="overview"><span class="nav-icon">⌂</span>Overview</button>
+          <button class="nav-item" data-view="quotes"><span class="nav-icon">▤</span>Quoting<span class="nav-count" id="nav-quotes">0</span></button>
+          <button class="nav-item" data-view="vehicles"><span class="nav-icon">⌁</span>Vehicles<span class="nav-count" id="nav-vehicles">0</span></button>
+          <button class="nav-item" data-view="contracts"><span class="nav-icon">▣</span>Contracts<span class="nav-count" id="nav-contracts">0</span></button>
+          <button class="nav-item" data-view="customers"><span class="nav-icon">♙</span>Customers</button>
+          <button class="nav-item" data-view="suppliers"><span class="nav-icon">▧</span>Suppliers</button>
+          <button class="nav-item" data-view="formulas"><span class="nav-icon">ƒ</span>Formulas</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="help-card"><span class="help-icon">✳</span><strong>Need a hand?</strong><p>Explore the demo workspace or ask your team.</p><button id="help-button">View quick guide <span>↗</span></button></div>
+          <button class="profile-button"><span class="avatar avatar-user">AM</span><span class="profile-copy"><strong>Alex Morgan</strong><small>Workspace admin</small></span><span class="more">···</span></button>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div class="breadcrumbs"><span>Workspace</span><span class="breadcrumb-slash">/</span><strong id="breadcrumb-current">Overview</strong></div>
+          <div class="topbar-actions"><span class="live-pill"><i></i> Demo data</span><button class="icon-button" id="reset-button" title="Reset demo data" aria-label="Reset demo data">↻</button><button class="avatar avatar-user top-avatar" title="Alex Morgan">AM</button></div>
+        </header>
+        <section class="page-content" id="page-content"></section>
+      </main>
+    </div>
+    <div id="modal-root"></div>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="./app.js"></script>
+  </body>
+</html>
