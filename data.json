@@ -1,6 +1,66 @@
 {
   "quotes": [
     {
+      "id": "QT-1050",
+      "customer": "Nokia",
+      "vehicle": "BMW M4",
+      "vehiclePrice": 98000,
+      "termMonths": 60,
+      "deposit": 0,
+      "residualValue": 39200,
+      "annualInterestRatePercent": 4.9,
+      "monthlyServiceFee": 35,
+      "marginPercent": 8,
+      "taxRatePercent": 20,
+      "status": "Approved",
+      "breakdown": {
+        "currency": "EUR",
+        "termMonths": 60,
+        "components": {
+          "depreciation": 980,
+          "financeCharge": 280.12,
+          "serviceFee": 35,
+          "margin": 103.61,
+          "vat": 279.75
+        },
+        "subtotal": 1398.73,
+        "monthlyTotal": 1678.48
+      },
+      "monthly": 1678.48,
+      "term": "60 months",
+      "date": "16 Dec 2026"
+    },
+    {
+      "id": "QT-1049",
+      "customer": "Apex Studio",
+      "vehicle": "Tesla Model 3",
+      "vehiclePrice": 65900,
+      "termMonths": 48,
+      "deposit": 0,
+      "residualValue": 26360,
+      "annualInterestRatePercent": 4.9,
+      "monthlyServiceFee": 35,
+      "marginPercent": 8,
+      "taxRatePercent": 20,
+      "status": "Draft",
+      "breakdown": {
+        "currency": "EUR",
+        "termMonths": 48,
+        "components": {
+          "depreciation": 823.75,
+          "financeCharge": 188.36,
+          "serviceFee": 35,
+          "margin": 83.77,
+          "vat": 226.18
+        },
+        "subtotal": 1130.88,
+        "monthlyTotal": 1357.06
+      },
+      "monthly": 1357.06,
+      "term": "48 months",
+      "date": "16 Dec 2026"
+    },
+    {
       "id": "QT-1048",
       "customer": "Apex Studio",
       "vehicle": "Volvo XC60 Recharge",
@@ -153,6 +213,14 @@
   ],
   "customers": [
     {
+      "id": "CUS-022",
+      "name": "Nokia",
+      "contact": "miro nissinen",
+      "email": "miro@test.com",
+      "vehicles": 1,
+      "status": "Active"
+    },
+    {
       "id": "CUS-021",
       "name": "Apex Studio",
       "contact": "Jamie Park",
@@ -194,16 +262,116 @@
     }
   ],
   "vehicles": [
-    { "id": "VEH-101", "make": "Volvo", "model": "XC60 Recharge", "year": 2025, "registration": "APX-101", "customerId": "CUS-021", "supplierId": "SUP-008", "status": "Leased" },
-    { "id": "VEH-102", "make": "Volvo", "model": "EX30", "year": 2024, "registration": "APX-102", "customerId": "CUS-021", "supplierId": "SUP-008", "status": "Leased" },
-    { "id": "VEH-103", "make": "Tesla", "model": "Model 3", "year": 2025, "registration": "APX-103", "customerId": "CUS-021", "supplierId": "SUP-005", "status": "Available" },
-    { "id": "VEH-104", "make": "Polestar", "model": "2 Long range", "year": 2025, "registration": "MRO-201", "customerId": "CUS-020", "supplierId": "SUP-007", "status": "Leased" },
-    { "id": "VEH-105", "make": "BMW", "model": "i4 eDrive40", "year": 2024, "registration": "MRO-202", "customerId": "CUS-020", "supplierId": "SUP-006", "status": "Leased" },
-    { "id": "VEH-106", "make": "BMW", "model": "i4 eDrive40", "year": 2025, "registration": "FLD-301", "customerId": "CUS-019", "supplierId": "SUP-006", "status": "Leased" },
-    { "id": "VEH-107", "make": "Audi", "model": "Q4 e-tron", "year": 2024, "registration": "FLD-302", "customerId": "CUS-019", "supplierId": "SUP-004", "status": "Maintenance" },
-    { "id": "VEH-108", "make": "Tesla", "model": "Model Y Long Range", "year": 2025, "registration": "LUM-401", "customerId": "CUS-018", "supplierId": "SUP-005", "status": "Leased" },
-    { "id": "VEH-109", "make": "Volvo", "model": "XC60 Recharge", "year": 2025, "registration": "NOA-501", "customerId": "CUS-017", "supplierId": "SUP-008", "status": "Leased" },
-    { "id": "VEH-110", "make": "Audi", "model": "Q4 e-tron", "year": 2024, "registration": "NOA-502", "customerId": "CUS-017", "supplierId": "SUP-004", "status": "Available" }
+    {
+      "id": "VEH-111",
+      "make": "BMW",
+      "model": "M4",
+      "year": 2026,
+      "registration": "FPF-659",
+      "customerId": "CUS-022",
+      "supplierId": "",
+      "status": "Leased"
+    },
+    {
+      "id": "VEH-101",
+      "make": "Volvo",
+      "model": "XC60 Recharge",
+      "year": 2025,
+      "registration": "APX-101",
+      "customerId": "CUS-021",
+      "supplierId": "SUP-008",
+      "status": "Leased"
+    },
+    {
+      "id": "VEH-102",
+      "make": "Volvo",
+      "model": "EX30",
+      "year": 2024,
+      "registration": "APX-102",
+      "customerId": "CUS-021",
+      "supplierId": "SUP-008",
+      "status": "Leased"
+    },
+    {
+      "id": "VEH-103",
+      "make": "Tesla",
+      "model": "Model 3",
+      "year": 2025,
+      "registration": "APX-103",
+      "customerId": "CUS-021",
+      "supplierId": "SUP-005",
+      "status": "Available"
+    },
+    {
+      "id": "VEH-104",
+      "make": "Polestar",
+      "model": "2 Long range",
+      "year": 2025,
+      "registration": "MRO-201",
+      "customerId": "CUS-020",
+      "supplierId": "SUP-007",
+      "status": "Leased"
+    },
+    {
+      "id": "VEH-105",
+      "make": "BMW",
+      "model": "i4 eDrive40",
+      "year": 2024,
+      "registration": "MRO-202",
+      "customerId": "CUS-020",
+      "supplierId": "SUP-006",
+      "status": "Leased"
+    },
+    {
+      "id": "VEH-106",
+      "make": "BMW",
+      "model": "i4 eDrive40",
+      "year": 2025,
+      "registration": "FLD-301",
+      "customerId": "CUS-019",
+      "supplierId": "SUP-006",
+      "status": "Leased"
+    },
+    {
+      "id": "VEH-107",
+      "make": "Audi",
+      "model": "Q4 e-tron",
+      "year": 2024,
+      "registration": "FLD-302",
+      "customerId": "CUS-019",
+      "supplierId": "SUP-004",
+      "status": "Maintenance"
+    },
+    {
+      "id": "VEH-108",
+      "make": "Tesla",
+      "model": "Model Y Long Range",
+      "year": 2025,
+      "registration": "LUM-401",
+      "customerId": "CUS-018",
+      "supplierId": "SUP-005",
+      "status": "Leased"
+    },
+    {
+      "id": "VEH-109",
+      "make": "Volvo",
+      "model": "XC60 Recharge",
+      "year": 2025,
+      "registration": "NOA-501",
+      "customerId": "CUS-017",
+      "supplierId": "SUP-008",
+      "status": "Leased"
+    },
+    {
+      "id": "VEH-110",
+      "make": "Audi",
+      "model": "Q4 e-tron",
+      "year": 2024,
+      "registration": "NOA-502",
+      "customerId": "CUS-017",
+      "supplierId": "SUP-004",
+      "status": "Available"
+    }
   ],
   "suppliers": [
     {
@@ -298,6 +466,33 @@
     }
   ],
   "contracts": [
+    {
+      "id": "CON-002",
+      "quoteId": "QT-1050",
+      "vehicleId": "VEH-111",
+      "customerId": "CUS-022",
+      "customer": "Nokia",
+      "vehicle": "BMW M4",
+      "registration": "FPF-659",
+      "termMonths": 60,
+      "monthly": 1678.48,
+      "breakdown": {
+        "currency": "EUR",
+        "termMonths": 60,
+        "components": {
+          "depreciation": 980,
+          "financeCharge": 280.12,
+          "serviceFee": 35,
+          "margin": 103.61,
+          "vat": 279.75
+        },
+        "subtotal": 1398.73,
+        "monthlyTotal": 1678.48
+      },
+      "startDate": "2027-01-01",
+      "endDate": "2032-01-01",
+      "status": "Scheduled"
+    },
     {
       "id": "CON-001",
       "quoteId": "QT-1047",
